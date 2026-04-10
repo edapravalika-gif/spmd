@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Progress System</title>
+    <link rel="stylesheet" href="student/static/style.css">
+    <style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: url("/static/images/bg.png") no-repeat center center fixed;
+        background-size: cover;
+    }
+
+    .overlay {
+        min-height: 100vh;
+        background: rgba(0, 0, 0, 0.45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        width: 350px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .card h2 {
+        margin-bottom: 20px;
+    }
+
+    .card a {
+        display: block;
+        margin: 12px 0;
+        padding: 12px;
+        background: #2563eb;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+    }
+
+    .card a:hover {
+        background: #1e40af;
+    }
+</style>
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card">
+        <h2>Student Progress Monitoring Dashboard</h2>
+    <a href="/qr_page">Login using QR Code</a>
+    <a href="/login">Login without QR Code</a>
+</div>
+
+</body>
+</html>
